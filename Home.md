@@ -1,0 +1,1 @@
+Inkremendiaalne lähenemine on meetod, kus arendatakse, lahendatakse või viiakse ellu projekti või ülesande osad järk-järgult, väikeste sammudega e projekti ei arendata edasi enne kui eelmised sammud on täidetud. 
