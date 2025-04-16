@@ -1,4 +1,4 @@
-iterative model is a software development approach where the  software is developed in repeating cycles or iterations. each iteration involves revisiting and improving previous work, with the goal to improve the software over time.
+![]("C:\Users\opilane\Downloads\image.webp")iterative model is a software development approach where the  software is developed in repeating cycles or iterations. each iteration involves revisiting and improving previous work, with the goal to improve the software over time.
 features of the iterative Model:
 The base is created using the set of requirements. then features are added to this base product, until complete.
 The functionality of the software products boost incrementally as we progress through iterations.
@@ -33,3 +33,25 @@ The incremental model is used for project that have requirements, that are likel
 ![incremental](phases-of-incremental-model.webp)
 
 Advantages:
+fast software release,  allows to early release of basic, working versions of software
+Model has reduced risks of big failures.
+it's flexible and adaptive,  changes can be implemented more easily during the development process
+
+Disadvantages: 
+integration of new increments can be challenging,  especially if the structure is different.
+continuous maintenance. As more increments are added maintaining and updating the project may become more complex and challenging to maintain.
+
+Comparison:
+iterational model focuses on repeating cycles of development,
+frequent feedback from user in each iteration, leading to changes,
+good for projects where full scope isn't sure yet,
+high flexibility in risk management: risks are addressed in each iteration, allowing frequent adjustments
+Progressive refinement: The system is progressively refined with each iteration, but not complete until the final iteration.
+
+Incremental Model:
+has growing approach: the system is built in parts, with each increment adding new funcionalities.
+frequent feedback, feedback is given
+
+
+
+
